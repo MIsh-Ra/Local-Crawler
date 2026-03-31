@@ -6,7 +6,7 @@ import time, json, re
 from pathlib import Path
 
 BASE_URL = "http://172.22.2.20:8080/jspui/"
-SAVE_DIR = Path("/home/23uec552/we_go_crawlin")
+SAVE_DIR = Path("/home/23uec552/crawler_stuff/Downloads")
 METADATA_FILE = SAVE_DIR / "metadata.json"
 VISITED_FILE = SAVE_DIR / "visited.txt"
 
